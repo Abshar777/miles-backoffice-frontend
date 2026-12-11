@@ -409,7 +409,7 @@ const ChannelMessageRow = memo(function ChannelMessageRow({
           )}
           {/* Bubble (text + attachments together) */}
           {msg.deleted ? (
-            <div className="inline-block rounded-2xl px-4 py-2 max-w-lg bg-slate-100 text-slate-400 italic text-sm">🚫 This message was deleted</div>
+            <div className="inline-block rounded-2xl px-4 py-2 max-w-lg bg-slate-100 text-slate-400 italic text-sm">🚫 This message was 1 deleted</div>
           ) : isEditing ? (
             <div className="flex flex-col gap-1 max-w-lg">
               <textarea value={editText} onChange={e => onEditTextChange(e.target.value)} rows={2}
